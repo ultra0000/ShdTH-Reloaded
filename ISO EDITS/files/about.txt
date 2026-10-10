@@ -10,11 +10,11 @@ It is recommended to play this ROM Hack
 ..on Nintendont:
 ....with Unlock Read Speed ON
 
-There are 4:3 and 16:9 versions available.
+There are 4:3 and 16:9 versions available, as well as an "SX" build for speedrunners.
 Do not use Nintendont/Dolphin built in "Widescreen Hacks", this ROM already properly handles aspect ratio adjustments.
 
-BETA 5
-Release 2026-08-18
+BETA 6
+Release 2026-10-10
 
 Source code in ultra0's repository ShdTH-Reloaded on GitHub
 https://github.com/ultra0000/ShdTH-Reloaded
